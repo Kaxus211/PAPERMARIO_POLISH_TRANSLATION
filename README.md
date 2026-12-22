@@ -1,6 +1,5 @@
 # PAPERMARIO_POLISH_TRANSLATION
 Paper Mario (Nintendo 64) – Spolszczenie PL
-Wersja: 1.0
 
 Autor: Kaxus
 
